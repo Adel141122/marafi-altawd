@@ -13,10 +13,11 @@
 <meta property="og:description" content="مقاولات عامة وإنشاءات وترميم وإعادة تأهيل المباني في الدمام والمنطقة الشرقية، بتنفيذ منظم ونطاق أعمال واضح.">
 <meta property="og:url" content="https://marafialtawd.com/">
 <meta property="og:locale" content="ar_SA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231C1A17'/%3E%3Cg fill='%23D6C2A6'%3E%3Ccircle cx='50' cy='50' r='42' fill='none' stroke='%23D6C2A6' stroke-width='6'/%3E%3Cpath d='M35 20H65V26.7H58.3L60.8 66.7H39.2L41.7 26.7H35Z'/%3E%3Cpath d='M23.3 70H76.7V77.5H23.3Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="canonical" href="https://marafialtawd.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Saira:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Saira:wght@400;500;600&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,7 +45,7 @@
     --line:rgba(107,87,70,.42); --line-soft:rgba(107,87,70,.22);
     --grid:rgba(214,194,166,.05);
     --maxw:1180px;
-    --ar:"IBM Plex Sans Arabic","GE SS Two","Segoe UI",Tahoma,sans-serif;
+    --ar:"Tajawal","Segoe UI",Tahoma,sans-serif;
     --lat:"Saira","DIN Next LT Pro",system-ui,sans-serif;
   }
   *{box-sizing:border-box}
@@ -53,7 +54,7 @@
     font-family:var(--ar);font-weight:400;line-height:1.85;font-size:17px;
     -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-  h1,h2,h3,h4,h5{margin:0;color:var(--cream);font-weight:600;line-height:1.3;text-wrap:balance}
+  h1,h2,h3,h4,h5{margin:0;color:var(--cream);font-weight:700;line-height:1.3;text-wrap:balance}
   p{margin:0}
   a{color:inherit;text-decoration:none}
   ul{margin:0;padding:0;list-style:none}
@@ -73,12 +74,12 @@
     background:transparent;cursor:pointer;transition:background .2s,color .2s,transform .15s;text-align:center}
   .btn:hover{background:var(--sand);color:var(--ink)}
   .btn:active{transform:translateY(1px)}
-  .btn-solid{background:var(--sand);color:var(--ink);border-color:var(--sand)}
-  .btn-solid:hover{background:var(--cream);border-color:var(--cream)}
+  .btn-solid{background:#9E4F2C;color:#fff;border-color:#9E4F2C}
+  .btn-solid:hover{background:#84401F;color:#fff;border-color:#84401F}
   .btn-ghost{border-color:transparent;color:var(--sand);padding-inline:10px}
   .btn-ghost:hover{background:transparent;color:var(--cream);text-decoration:underline}
-  .btn-wa{border-color:#3f6b52;color:var(--cream)}
-  .btn-wa:hover{background:#2f5741;color:#fff;border-color:#2f5741}
+  .btn-wa{border-color:#9E4F2C;color:var(--cream)}
+  .btn-wa:hover{background:#9E4F2C;color:#fff;border-color:#9E4F2C}
 
   /* Header */
   header{position:sticky;top:0;z-index:100;background:rgba(28,26,23,.9);
@@ -178,19 +179,6 @@
   .get svg{width:24px;height:24px;color:var(--sand);flex:none}
   .get span{font-size:16px;color:var(--cream);font-weight:500}
 
-  /* Portfolio */
-  .pf-empty{border:1px dashed var(--line);background:var(--ink-2);padding:52px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
-  .pf-empty .pf-ico{width:54px;height:54px;color:var(--umber)}
-  .pf-empty h3{font-size:23px}
-  .pf-empty p{font-size:16px;color:var(--stone);max-width:56ch}
-  .pf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .pcard{border:1px solid var(--line);background:var(--ink-2);overflow:hidden}
-  .pcard .ph{aspect-ratio:4/3;background:var(--ink-3);border-bottom:1px solid var(--line-soft);position:relative}
-  .pcard .cat{position:absolute;top:0;inset-inline-start:0;background:var(--sand);color:var(--ink);font-size:12.5px;font-weight:600;padding:6px 13px}
-  .pcard .info{padding:20px 22px;display:flex;flex-direction:column;gap:7px}
-  .pcard h4{font-size:18px}
-  .pcard .meta{font-family:var(--lat);font-size:13px;color:var(--umber);margin-top:4px}
-
   /* Reviews */
   .rv-empty{border:1px dashed var(--line);background:var(--ink-2);padding:44px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
   .rv-empty .rv-ico{width:46px;height:46px;color:var(--umber)}
@@ -265,9 +253,9 @@
 
   /* WhatsApp float */
   .wa-float{position:fixed;inset-inline-start:20px;bottom:20px;z-index:120;width:56px;height:56px;
-    background:#2f5741;border:1px solid #3f6b52;color:#fff;display:inline-flex;align-items:center;justify-content:center;
+    background:#9E4F2C;border:1px solid #9E4F2C;color:#fff;display:inline-flex;align-items:center;justify-content:center;
     transition:transform .2s,background .2s}
-  .wa-float:hover{background:#3a6b52;transform:translateY(-3px)}
+  .wa-float:hover{background:#84401F;transform:translateY(-3px)}
   .wa-float svg{width:28px;height:28px}
 
   /* Motion */
@@ -281,7 +269,7 @@
   html.motion .hero .cta{animation-delay:.28s}
   html.motion .hero-points{animation-delay:.36s}
   @keyframes heroIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-  html.motion .logoreveal .lr-ring{stroke-dasharray:202;stroke-dashoffset:202;transform:rotate(-90deg);transform-box:fill-box;transform-origin:center;animation:lrRing 1s cubic-bezier(.65,0,.35,1) .15s forwards}
+  html.motion .logoreveal .lr-ring{stroke-dasharray:278;stroke-dashoffset:278;transform:rotate(-90deg);transform-box:fill-box;transform-origin:center;animation:lrRing 1s cubic-bezier(.65,0,.35,1) .15s forwards}
   html.motion .logoreveal .lr-pillar,html.motion .logoreveal .lr-base{opacity:0;transform:translateY(7px);transform-box:fill-box;transform-origin:50% 100%;animation:lrRise .55s cubic-bezier(.22,.61,.36,1) forwards}
   html.motion .logoreveal .lr-pillar{animation-delay:.7s}
   html.motion .logoreveal .lr-base{animation-delay:.95s}
@@ -302,7 +290,7 @@
   /* Responsive */
   @media (max-width:980px){
     .about,.contact{grid-template-columns:1fr;gap:38px}
-    .aud,.steps,.why,.gets,.pf-grid,.rv-grid{grid-template-columns:1fr 1fr}
+    .aud,.steps,.why,.gets,.rv-grid{grid-template-columns:1fr 1fr}
     .step:nth-child(3n),.why-item:nth-child(3n){border-inline-end:1px solid var(--line-soft)}
     .step:nth-child(2n),.why-item:nth-child(2n){border-inline-end:0}
     .step:nth-last-child(-n+3),.why-item:nth-last-child(-n+3){border-bottom:1px solid var(--line-soft)}
@@ -315,7 +303,7 @@
     .actions .btn{display:none}
     section{padding:60px 0}
     .hero .inner{padding:54px 0 62px}
-    .svc,.aud,.steps,.why,.gets,.pf-grid,.rv-grid{grid-template-columns:1fr}
+    .svc,.aud,.steps,.why,.gets,.rv-grid{grid-template-columns:1fr}
     .svc-card{border-inline-end:0;border-bottom:1px solid var(--line-soft)}
     .svc-card:last-child{border-bottom:0}
     .step,.why-item{border-inline-end:0!important}
@@ -336,9 +324,9 @@
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="مرافئ الطود للمقاولات">
       <svg class="mark logoreveal" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-        <circle class="lr-ring" cx="50" cy="47" r="32" stroke="#D6C2A6" stroke-width="8"/>
-        <path class="lr-pillar" d="M45 23 L55 23 L61 71 L39 71 Z" fill="#D6C2A6"/>
-        <rect class="lr-base" x="33" y="69" width="34" height="11" fill="#D6C2A6" stroke="#1C1A17" stroke-width="1.6"/>
+        <circle class="lr-ring" cx="50" cy="50" r="44.2" stroke="#D6C2A6" stroke-width="5.8"/>
+        <path class="lr-pillar" d="M35 20H65V26.7H58.3L60.8 66.7H39.2L41.7 26.7H35Z" fill="#D6C2A6"/>
+        <path class="lr-base" d="M23.3 70H76.7V77.5H23.3Z" fill="#D6C2A6"/>
       </svg>
       <span class="txt"><span class="ar">مرافئ الطود</span><span class="en">Marafi Altawd</span></span>
     </a>
@@ -346,7 +334,6 @@
       <a href="#about">من نحن</a>
       <a href="#services">خدماتنا</a>
       <a href="#process">كيف نعمل</a>
-      <a href="#projects">مشاريعنا</a>
       <a href="#faq">الأسئلة الشائعة</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
@@ -365,9 +352,9 @@
     <div class="wrap inner">
       <div class="hero-mark">
         <svg viewBox="0 0 100 100" class="logoreveal" fill="none" aria-hidden="true">
-          <circle class="lr-ring" cx="50" cy="47" r="32" stroke="#D6C2A6" stroke-width="7"/>
-          <path class="lr-pillar" d="M45 23 L55 23 L61 71 L39 71 Z" fill="#D6C2A6"/>
-          <rect class="lr-base" x="33" y="69" width="34" height="11" fill="#D6C2A6" stroke="#1C1A17" stroke-width="1.4"/>
+          <circle class="lr-ring" cx="50" cy="50" r="44.2" stroke="#D6C2A6" stroke-width="5.8"/>
+          <path class="lr-pillar" d="M35 20H65V26.7H58.3L60.8 66.7H39.2L41.7 26.7H35Z" fill="#D6C2A6"/>
+          <path class="lr-base" d="M23.3 70H76.7V77.5H23.3Z" fill="#D6C2A6"/>
         </svg>
       </div>
       <span class="eyebrow">نُرسي الثقة، ونبني ما يدوم</span>
@@ -541,41 +528,6 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow">أعمالنا</span>
-        <h2>مشاريعنا</h2>
-      </div>
-      <!--
-        ═══════════════ إضافة مشروع حقيقي مستقبلاً ═══════════════
-        عند توفّر مشروع منفّذ بصوره، احذف كتلة (.pf-empty) بالأسفل،
-        وأزل التعليق عن (.pf-grid) وكرّر بطاقة <article class="pcard"> لكل مشروع:
-
-        <div class="pf-grid" data-reveal>
-          <article class="pcard">
-            <div class="ph"><span class="cat">إنشاءات</span>
-              <img src="projects/project1.jpg" alt="اسم المشروع" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <div class="info">
-              <h4>اسم المشروع</h4>
-              <p style="font-size:14.5px;color:var(--stone)">نطاق الأعمال باختصار.</p>
-              <div class="meta">المدينة · نوع المشروع · مدة التنفيذ</div>
-            </div>
-          </article>
-        </div>
-        ══════════════════════════════════════════════════════════
-      -->
-      <div class="pf-empty" data-reveal>
-        <svg class="pf-ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M6 40V14l18-8 18 8v26"/><path d="M6 40h36"/><rect x="18" y="26" width="12" height="14"/><path d="M13 18h6M29 18h6M13 24h4"/></svg>
-        <h3>مشاريع تُبنى على الثقة</h3>
-        <p>نعمل على بناء سجل مشاريع موثّق يعكس مستوى التنفيذ والالتزام الذي نطمح لتقديمه في كل مشروع. سيظهر هنا معرض أعمالنا تباعاً.</p>
-        <a href="#quote" class="btn btn-solid">هل لديك مشروع؟ ابدأ معنا</a>
-      </div>
-    </div>
-  </section>
-
   <!-- REVIEWS: مخفي مؤقتاً حتى توفّر تقييم حقيقي من عميل فعلي. لإعادته: انسخ قسم آراء العملاء من نسخة سابقة واستبدل كتلة rv-empty ببطاقات rv-card حقيقية. -->
 
   <!-- CONTACT / QUOTE -->
@@ -671,9 +623,9 @@
       <div class="about-col">
         <a class="brand" href="#top" aria-label="مرافئ الطود للمقاولات">
           <svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-            <circle cx="50" cy="47" r="32" stroke="#D6C2A6" stroke-width="8"/>
-            <path d="M45 23 L55 23 L61 71 L39 71 Z" fill="#D6C2A6"/>
-            <rect x="33" y="69" width="34" height="11" fill="#D6C2A6" stroke="#232019" stroke-width="1.6"/>
+            <circle cx="50" cy="50" r="44.2" stroke="#D6C2A6" stroke-width="5.8"/>
+            <path d="M35 20H65V26.7H58.3L60.8 66.7H39.2L41.7 26.7H35Z" fill="#D6C2A6"/>
+            <path d="M23.3 70H76.7V77.5H23.3Z" fill="#D6C2A6"/>
           </svg>
           <span class="txt"><span class="ar">مرافئ الطود</span><span class="en">Marafi Altawd Contracting</span></span>
         </a>
@@ -686,7 +638,6 @@
           <li><a href="#top">الرئيسية</a></li>
           <li><a href="#about">من نحن</a></li>
           <li><a href="#services">خدماتنا</a></li>
-          <li><a href="#projects">مشاريعنا</a></li>
           <li><a href="#process">كيف نعمل</a></li>
           <li><a href="#faq">الأسئلة الشائعة</a></li>
           <li><a href="#contact">تواصل معنا</a></li>
